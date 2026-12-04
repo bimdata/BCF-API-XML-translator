@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "bcf-api-xml"
-version = "0.4.21"
+version = "0.4.22"
 description = "Convert BCF-API to BCF-XML"
 authors = ["Hugo Duroux <hugo@bimdata.io>"]
 license = "MIT"
@@ -12,9 +12,10 @@ repository = "https://github.com/bimdata/BCF-API-XML-translator"
 python = "^3.14"
 lxml = "^6.1.2"
 generateDS = "^2.35.13"
-python-dateutil = "^4.0.0"
+python-dateutil = ">=2.7"
 xlsxwriter = "^3.2.9"
-pillow = ">=13"
+pillow = ">=8"
+requests = ">=2"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^9.1.1"
